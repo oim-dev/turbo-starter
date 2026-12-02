@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 3,
+  "dataVersion": 1,
+  "kind": "work-session",
+  "id": "Z5aGwA6x",
+  "revision": 1,
+  "key": null,
+  "aliases": [],
+  "data": {
+    "id": "Z5aGwA6x",
+    "key": "S-Z5aGwA6x",
+    "title": "Обсудить локальную подготовку изображений public через imgproxy",
+    "description": [
+      "Предложить способ массово конвертировать статические изображения из public локально при разработке с шагом по ширине 100 px. Под капотом использовать image proxy, без БД конкретного сервера; отличить от существующей S3-медиатеки админки. Обсуждение без реализации: проверить текущее устройство проекта, предложить схему и вопросы для согласования."
+    ],
+    "parentSessionId": null,
+    "originCheckpointId": null,
+    "createdByRunId": null,
+    "parentSequence": null,
+    "status": "open",
+    "currentRunId": "sWu61JLq",
+    "sequence": 2,
+    "result": [
+      ""
+    ],
+    "createdAt": "2026-12-02T11:07:28.518Z",
+    "updatedAt": "2026-12-02T11:07:28.518Z",
+    "closedAt": null,
+    "revision": 1
+  },
+  "createdAt": "2026-12-02T11:07:28.518Z",
+  "createdBy": "agent",
+  "updatedAt": "2026-12-02T11:07:28.518Z",
+  "updatedBy": "agent"
+}
