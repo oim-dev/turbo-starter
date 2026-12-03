@@ -3,7 +3,7 @@
   "dataVersion": 1,
   "kind": "work-session",
   "id": "pCd5RNmP",
-  "revision": 2,
+  "revision": 4,
   "key": null,
   "aliases": [],
   "data": {
@@ -25,19 +25,19 @@
     "originCheckpointId": null,
     "createdByRunId": null,
     "parentSequence": null,
-    "status": "open",
-    "currentRunId": "FDvt66lE",
-    "sequence": 3,
+    "status": "completed",
+    "currentRunId": null,
+    "sequence": 6,
     "result": [
-      ""
+      "Состав первой версии уточнён: один reviewer и восемь экспертов, из них один новый — code-style-expert. Подтверждена граница первой итерации без переписывания скиллов. Предложение и текущие правила сохранены в DOC-19; код и конфигурации не изменялись, пилот не запускался."
     ],
     "createdAt": "2026-12-03T11:41:51.875Z",
-    "updatedAt": "2026-12-03T11:41:53.147Z",
-    "closedAt": null,
-    "revision": 2
+    "updatedAt": "2026-12-03T11:43:14.962Z",
+    "closedAt": "2026-12-03T11:43:14.962Z",
+    "revision": 4
   },
   "createdAt": "2026-12-03T11:41:51.875Z",
   "createdBy": "agent",
-  "updatedAt": "2026-12-03T11:41:53.147Z",
+  "updatedAt": "2026-12-03T11:43:14.962Z",
   "updatedBy": "agent"
 }

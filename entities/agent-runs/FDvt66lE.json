@@ -3,7 +3,7 @@
   "dataVersion": 1,
   "kind": "agent-run",
   "id": "FDvt66lE",
-  "revision": 1,
+  "revision": 2,
   "key": null,
   "aliases": [],
   "data": {
@@ -23,18 +23,20 @@
     "client": "pi",
     "sourceSessionId": "01a23b63-6b58-7157-88c2-ea471d2af367",
     "startedAt": "2026-12-03T11:41:51.875Z",
-    "endedAt": null,
+    "endedAt": "2026-12-03T11:43:14.962Z",
     "startedSequence": 2,
-    "endedSequence": null,
-    "endReason": null,
+    "endedSequence": 5,
+    "endReason": "completed",
     "predecessorRunId": null,
     "reason": [
       ""
     ],
-    "endSummary": null
+    "endSummary": [
+      "Состав первой версии уточнён: один reviewer и восемь экспертов, из них один новый — code-style-expert. Подтверждена граница первой итерации без переписывания скиллов. Предложение и текущие правила сохранены в DOC-19; код и конфигурации не изменялись, пилот не запускался."
+    ]
   },
   "createdAt": "2026-12-03T11:41:51.875Z",
   "createdBy": "agent",
-  "updatedAt": "2026-12-03T11:41:51.875Z",
+  "updatedAt": "2026-12-03T11:43:14.962Z",
   "updatedBy": "agent"
 }
