@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 3,
+  "dataVersion": 1,
+  "kind": "work-checkpoint",
+  "id": "9D7P4koo",
+  "revision": 1,
+  "key": null,
+  "aliases": [],
+  "data": {
+    "id": "9D7P4koo",
+    "key": "CP-9D7P4koo",
+    "sessionId": "Kvu4Pkln",
+    "runId": "nMbfGfrE",
+    "sequence": 5,
+    "title": "Docker-инфраструктура готова",
+    "summary": "",
+    "body": [
+      "`docker compose -p turbo-starter-local-dev -f infra/dev/docker-compose.yml up -d --no-build --wait --wait-timeout 160` успешно создал отдельную сеть и три новых volumes. PostgreSQL, MinIO, RabbitMQ и imgproxy прошли healthchecks; одноразовый minio-init завершился успешно. Использованы уже собранные локальные образы. Старое окружение и его volumes не менялись. Далее — проверка пустой базы, миграции и запуск приложений.",
+      ""
+    ],
+    "done": [
+      ""
+    ],
+    "remaining": [
+      ""
+    ],
+    "nextStep": [
+      ""
+    ],
+    "checks": [
+      ""
+    ],
+    "references": [],
+    "createdAt": "2026-12-03T14:00:19.508Z",
+    "createdBy": "agent",
+    "kind": "progress",
+    "intentId": "CK2NZKvZ",
+    "acceptedSessionIds": []
+  },
+  "createdAt": "2026-12-03T14:00:19.508Z",
+  "createdBy": "agent",
+  "updatedAt": "2026-12-03T14:00:19.508Z",
+  "updatedBy": "agent"
+}
