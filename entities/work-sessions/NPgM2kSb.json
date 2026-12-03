@@ -3,7 +3,7 @@
   "dataVersion": 1,
   "kind": "work-session",
   "id": "NPgM2kSb",
-  "revision": 1,
+  "revision": 2,
   "key": null,
   "aliases": [],
   "data": {
@@ -32,17 +32,17 @@
     "parentSequence": null,
     "status": "open",
     "currentRunId": "oD9DgKg1",
-    "sequence": 2,
+    "sequence": 3,
     "result": [
       ""
     ],
     "createdAt": "2026-12-03T10:18:08.097Z",
-    "updatedAt": "2026-12-03T10:18:08.097Z",
+    "updatedAt": "2026-12-03T10:18:29.596Z",
     "closedAt": null,
-    "revision": 1
+    "revision": 2
   },
   "createdAt": "2026-12-03T10:18:08.097Z",
   "createdBy": "agent",
-  "updatedAt": "2026-12-03T10:18:08.097Z",
+  "updatedAt": "2026-12-03T10:18:29.596Z",
   "updatedBy": "agent"
 }
