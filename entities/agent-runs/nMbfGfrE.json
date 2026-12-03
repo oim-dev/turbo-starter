@@ -3,7 +3,7 @@
   "dataVersion": 1,
   "kind": "agent-run",
   "id": "nMbfGfrE",
-  "revision": 1,
+  "revision": 2,
   "key": null,
   "aliases": [],
   "data": {
@@ -23,18 +23,21 @@
     "client": "pi",
     "sourceSessionId": "01a23c32-9a9c-746d-9e30-3b68d01acb21",
     "startedAt": "2026-12-03T13:58:51.917Z",
-    "endedAt": null,
+    "endedAt": "2026-12-03T14:01:48.587Z",
     "startedSequence": 2,
-    "endedSequence": null,
-    "endReason": null,
+    "endedSequence": 7,
+    "endReason": "completed",
     "predecessorRunId": null,
     "reason": [
       ""
     ],
-    "endSummary": null
+    "endSummary": [
+      "Локальный dev-стек запущен и оставлен в работе: сайт :3000, админка :3001, два API :4000/:4001, работающий воркер, отдельный Docker Compose `turbo-starter-local-dev` и существующий Relay Web :4700 с прежним проектом. HTTP-ответы, Docker healthchecks и вход/выход в админке проверены. Миграции выполнены только на новой базе, старые данные сохранены. Фактические адреса, проверки, ограничения и команды управления — в `CP-ks6xskdF`.",
+      ""
+    ]
   },
   "createdAt": "2026-12-03T13:58:51.917Z",
   "createdBy": "agent",
-  "updatedAt": "2026-12-03T13:58:51.917Z",
+  "updatedAt": "2026-12-03T14:01:48.587Z",
   "updatedBy": "agent"
 }

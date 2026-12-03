@@ -3,7 +3,7 @@
   "dataVersion": 1,
   "kind": "work-session",
   "id": "Kvu4Pkln",
-  "revision": 5,
+  "revision": 6,
   "key": null,
   "aliases": [],
   "data": {
@@ -20,19 +20,20 @@
     "originCheckpointId": null,
     "createdByRunId": null,
     "parentSequence": null,
-    "status": "open",
-    "currentRunId": "nMbfGfrE",
-    "sequence": 6,
+    "status": "completed",
+    "currentRunId": null,
+    "sequence": 8,
     "result": [
+      "Локальный dev-стек запущен и оставлен в работе: сайт :3000, админка :3001, два API :4000/:4001, работающий воркер, отдельный Docker Compose `turbo-starter-local-dev` и существующий Relay Web :4700 с прежним проектом. HTTP-ответы, Docker healthchecks и вход/выход в админке проверены. Миграции выполнены только на новой базе, старые данные сохранены. Фактические адреса, проверки, ограничения и команды управления — в `CP-ks6xskdF`.",
       ""
     ],
     "createdAt": "2026-12-03T13:58:51.917Z",
-    "updatedAt": "2026-12-03T14:01:40.342Z",
-    "closedAt": null,
-    "revision": 5
+    "updatedAt": "2026-12-03T14:01:48.587Z",
+    "closedAt": "2026-12-03T14:01:48.587Z",
+    "revision": 6
   },
   "createdAt": "2026-12-03T13:58:51.917Z",
   "createdBy": "agent",
-  "updatedAt": "2026-12-03T14:01:40.342Z",
+  "updatedAt": "2026-12-03T14:01:48.587Z",
   "updatedBy": "agent"
 }
