@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 3,
+  "dataVersion": 1,
+  "kind": "work-checkpoint",
+  "id": "ks6xskdF",
+  "revision": 1,
+  "key": null,
+  "aliases": [],
+  "data": {
+    "id": "ks6xskdF",
+    "key": "CP-ks6xskdF",
+    "sessionId": "Kvu4Pkln",
+    "runId": "nMbfGfrE",
+    "sequence": 6,
+    "title": "Dev-стек запущен и проверен",
+    "summary": "",
+    "body": [
+      "## Результат",
+      "Приложения оставлены в фоне (`systemd --user`, unit `turbo-starter-local-dev-apps.service`, команда `pnpm dev --ui=stream`). Сайт — http://localhost:3000/, админка — http://localhost:3001/, Client API — http://localhost:4000/docs, Admin API — http://localhost:4001/docs. Relay Web использует существующий сервер и прежний проект: http://localhost:4700/projects/project-0dr4/ . История запуска — http://localhost:4700/projects/project-0dr4/work-history (сессия `S-Kvu4Pkln`).",
+      "",
+      "Инфраструктура работает в отдельном Compose-проекте `turbo-starter-local-dev`: PostgreSQL :5544, MinIO :9000/:9001, RabbitMQ :5672/:15672, imgproxy :18080. У новой базы до миграций было 0 таблиц в public; все 32 миграции успешно применены к ней. Существующие volumes не мигрировали, не удаляли и не сбрасывали. Код и рабочие env не менялись.",
+      "",
+      "## Проверки",
+      "Все 4 постоянных контейнера healthy; `minio-init` завершился с кодом 0. Воркер изображений подключился к очереди, оба API слушают, создан начальный владелец. HTTP 200: главные страницы сайта, админки и Relay, Swagger обоих API, `/api/auth/providers` через dev-прокси админки, MinIO health и консоль, RabbitMQ Management, imgproxy health. В `agent-browser` открылись стартовая страница сайта и нужный проект в Relay, в истории отобразилась текущая сессия; в админке проверены вход штатным локальным аккаунтом и выход обратно на форму. Собственные браузерные сессии закрыты. Обработку конкретного изображения не прогоняли.",
+      "",
+      "## Управление",
+      "Логи приложений: `journalctl --user-unit turbo-starter-local-dev-apps.service -f`. Остановить приложения: `systemctl --user stop turbo-starter-local-dev-apps.service`; Docker после этого: `docker compose -p turbo-starter-local-dev -f infra/dev/docker-compose.yml down` (без `-v`, данные сохраняются). Действующий сервер Relay не перезапускался и не относится к этим командам остановки.",
+      ""
+    ],
+    "done": [
+      ""
+    ],
+    "remaining": [
+      ""
+    ],
+    "nextStep": [
+      ""
+    ],
+    "checks": [
+      ""
+    ],
+    "references": [],
+    "createdAt": "2026-12-03T14:01:40.342Z",
+    "createdBy": "agent",
+    "kind": "result",
+    "intentId": "CK2NZKvZ",
+    "acceptedSessionIds": []
+  },
+  "createdAt": "2026-12-03T14:01:40.342Z",
+  "createdBy": "agent",
+  "updatedAt": "2026-12-03T14:01:40.342Z",
+  "updatedBy": "agent"
+}
