@@ -3,7 +3,7 @@
   "dataVersion": 1,
   "kind": "work-session",
   "id": "Kvu4Pkln",
-  "revision": 1,
+  "revision": 2,
   "key": null,
   "aliases": [],
   "data": {
@@ -22,17 +22,17 @@
     "parentSequence": null,
     "status": "open",
     "currentRunId": "nMbfGfrE",
-    "sequence": 2,
+    "sequence": 3,
     "result": [
       ""
     ],
     "createdAt": "2026-12-03T13:58:51.917Z",
-    "updatedAt": "2026-12-03T13:58:51.917Z",
+    "updatedAt": "2026-12-03T13:58:59.435Z",
     "closedAt": null,
-    "revision": 1
+    "revision": 2
   },
   "createdAt": "2026-12-03T13:58:51.917Z",
   "createdBy": "agent",
-  "updatedAt": "2026-12-03T13:58:51.917Z",
+  "updatedAt": "2026-12-03T13:58:59.435Z",
   "updatedBy": "agent"
 }

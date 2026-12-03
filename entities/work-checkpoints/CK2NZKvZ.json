@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 3,
+  "dataVersion": 1,
+  "kind": "work-checkpoint",
+  "id": "CK2NZKvZ",
+  "revision": 1,
+  "key": null,
+  "aliases": [],
+  "data": {
+    "id": "CK2NZKvZ",
+    "key": "CP-CK2NZKvZ",
+    "sessionId": "Kvu4Pkln",
+    "runId": "nMbfGfrE",
+    "sequence": 3,
+    "title": "Поднять и проверить сервисы dev",
+    "summary": "",
+    "body": [
+      "## Цель и основание",
+      "По прямому поручению оператора поднять существующий локальный стек Turbo Starter, включая сайт, админку и Relay. Это запуск шаблона, не продуктовая разработка.",
+      "",
+      "## Границы и проверка",
+      "Использовать команды текущего репозитория и существующее подключение Relay. Не менять код, не останавливать чужие процессы и не сбрасывать существующие данные. Дождаться готовности Docker и приложений, проверить HTTP-ответы и доступ к тому же проекту в Relay, оставить сервисы запущенными и сообщить адреса.",
+      ""
+    ],
+    "done": [
+      ""
+    ],
+    "remaining": [
+      ""
+    ],
+    "nextStep": [
+      ""
+    ],
+    "checks": [
+      ""
+    ],
+    "references": [],
+    "createdAt": "2026-12-03T13:58:59.435Z",
+    "createdBy": "agent",
+    "kind": "intent",
+    "intentId": null,
+    "acceptedSessionIds": []
+  },
+  "createdAt": "2026-12-03T13:58:59.435Z",
+  "createdBy": "agent",
+  "updatedAt": "2026-12-03T13:58:59.435Z",
+  "updatedBy": "agent"
+}
