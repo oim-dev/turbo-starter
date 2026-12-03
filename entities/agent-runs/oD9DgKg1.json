@@ -3,7 +3,7 @@
   "dataVersion": 1,
   "kind": "agent-run",
   "id": "oD9DgKg1",
-  "revision": 1,
+  "revision": 2,
   "key": null,
   "aliases": [],
   "data": {
@@ -23,18 +23,21 @@
     "client": "pi",
     "sourceSessionId": null,
     "startedAt": "2026-12-03T10:18:08.097Z",
-    "endedAt": null,
+    "endedAt": "2026-12-03T10:22:26.365Z",
     "startedSequence": 2,
-    "endedSequence": null,
-    "endReason": null,
+    "endedSequence": 6,
+    "endReason": "completed",
     "predecessorRunId": null,
     "reason": [
       ""
     ],
-    "endSummary": null
+    "endSummary": [
+      "Исследование и проектирование завершены; реализация и живой пилот не поручались. Текущие роли, границы и ссылки сверены; `pnpm run agents:check` подтвердил 8 агентов и 26 актуальных выходов. CP-0Qxd7yQM — обследование текущего устройства; CP-boVazO3W — предложенный порядок распределения проверок по вопросам, новая специализация код-стиля, требования к доказательствам и условия приёмки. Не редактировали код и установленные скиллы. Предлагаемый следующий шаг: подтвердить пилот с OpenCode V2 либо назвать приоритетный клиент, затем проверить один контролируемый Next.js diff и неполное покрытие.",
+      ""
+    ]
   },
   "createdAt": "2026-12-03T10:18:08.097Z",
   "createdBy": "agent",
-  "updatedAt": "2026-12-03T10:18:08.097Z",
+  "updatedAt": "2026-12-03T10:22:26.365Z",
   "updatedBy": "agent"
 }
