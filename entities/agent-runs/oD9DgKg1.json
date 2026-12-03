@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 3,
+  "dataVersion": 1,
+  "kind": "agent-run",
+  "id": "oD9DgKg1",
+  "revision": 1,
+  "key": null,
+  "aliases": [],
+  "data": {
+    "id": "oD9DgKg1",
+    "key": "RUN-oD9DgKg1",
+    "sessionId": "NPgM2kSb",
+    "actor": "agent",
+    "operator": {
+      "name": "Sergei Gromov",
+      "email": "zz-gromov@ya.ru",
+      "source": "git"
+    },
+    "git": {
+      "branch": "master",
+      "commit": "2175fcddb63ba5e6bda312dab15d9e897a5a362a"
+    },
+    "client": "pi",
+    "sourceSessionId": null,
+    "startedAt": "2026-12-03T10:18:08.097Z",
+    "endedAt": null,
+    "startedSequence": 2,
+    "endedSequence": null,
+    "endReason": null,
+    "predecessorRunId": null,
+    "reason": [
+      ""
+    ],
+    "endSummary": null
+  },
+  "createdAt": "2026-12-03T10:18:08.097Z",
+  "createdBy": "agent",
+  "updatedAt": "2026-12-03T10:18:08.097Z",
+  "updatedBy": "agent"
+}
