@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 3,
+  "dataVersion": 1,
+  "kind": "work-checkpoint",
+  "id": "ShD6RSmx",
+  "revision": 1,
+  "key": null,
+  "aliases": [],
+  "data": {
+    "id": "ShD6RSmx",
+    "key": "CP-ShD6RSmx",
+    "sessionId": "pCd5RNmP",
+    "runId": "FDvt66lE",
+    "sequence": 3,
+    "title": "Сверить состав и границы первого запуска",
+    "summary": "",
+    "body": [
+      "Сверить действующий реестр, отделить имеющиеся роли от предлагаемого дополнения. Зафиксировать первичное ревью на текущих правилах и отложенную декомпозицию скиллов. Результат — список с краткой ответственностью и правилом выборочного вызова, без правок кода."
+    ],
+    "done": [
+      ""
+    ],
+    "remaining": [
+      ""
+    ],
+    "nextStep": [
+      ""
+    ],
+    "checks": [
+      ""
+    ],
+    "references": [
+      {
+        "ref": {
+          "kind": "document",
+          "id": "RSGVaWKT"
+        },
+        "key": "DOC-19",
+        "title": "Вызываемый ревьювер и профильные эксперты: предложение"
+      }
+    ],
+    "createdAt": "2026-12-03T11:41:53.147Z",
+    "createdBy": "agent",
+    "kind": "intent",
+    "intentId": null,
+    "acceptedSessionIds": []
+  },
+  "createdAt": "2026-12-03T11:41:53.147Z",
+  "createdBy": "agent",
+  "updatedAt": "2026-12-03T11:41:53.147Z",
+  "updatedBy": "agent"
+}

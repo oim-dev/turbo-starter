@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 3,
+  "dataVersion": 1,
+  "kind": "work-session",
+  "id": "pCd5RNmP",
+  "revision": 2,
+  "key": null,
+  "aliases": [],
+  "data": {
+    "id": "pCd5RNmP",
+    "key": "S-pCd5RNmP",
+    "title": "Уточнить состав первой версии агентского ревью",
+    "description": [
+      "## Поручение пользователя",
+      "",
+      "окей, итого какие у нас будут агенты ?",
+      "",
+      "PS: сейчас у нас стоит задача настроить первичный агентский ревью. В дальнейшем мы перепишем скилы, они не будут такими монолитными как референсы реакт и некста",
+      "",
+      "## Контекст",
+      "После завершённого обсуждения S-NPgM2kSb, результат CP-boVazO3W. Назвать состав первого запуска и зафиксировать, что переработка скиллов в него не входит. Не вносить изменения в код и не запускать ревью: текущий запрос — уточнение состава.",
+      ""
+    ],
+    "parentSessionId": null,
+    "originCheckpointId": null,
+    "createdByRunId": null,
+    "parentSequence": null,
+    "status": "open",
+    "currentRunId": "FDvt66lE",
+    "sequence": 3,
+    "result": [
+      ""
+    ],
+    "createdAt": "2026-12-03T11:41:51.875Z",
+    "updatedAt": "2026-12-03T11:41:53.147Z",
+    "closedAt": null,
+    "revision": 2
+  },
+  "createdAt": "2026-12-03T11:41:51.875Z",
+  "createdBy": "agent",
+  "updatedAt": "2026-12-03T11:41:53.147Z",
+  "updatedBy": "agent"
+}

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 3,
+  "dataVersion": 1,
+  "kind": "agent-run",
+  "id": "FDvt66lE",
+  "revision": 1,
+  "key": null,
+  "aliases": [],
+  "data": {
+    "id": "FDvt66lE",
+    "key": "RUN-FDvt66lE",
+    "sessionId": "pCd5RNmP",
+    "actor": "agent",
+    "operator": {
+      "name": "Sergei Gromov",
+      "email": "zz-gromov@ya.ru",
+      "source": "git"
+    },
+    "git": {
+      "branch": "master",
+      "commit": "2175fcddb63ba5e6bda312dab15d9e897a5a362a"
+    },
+    "client": "pi",
+    "sourceSessionId": "01a23b63-6b58-7157-88c2-ea471d2af367",
+    "startedAt": "2026-12-03T11:41:51.875Z",
+    "endedAt": null,
+    "startedSequence": 2,
+    "endedSequence": null,
+    "endReason": null,
+    "predecessorRunId": null,
+    "reason": [
+      ""
+    ],
+    "endSummary": null
+  },
+  "createdAt": "2026-12-03T11:41:51.875Z",
+  "createdBy": "agent",
+  "updatedAt": "2026-12-03T11:41:51.875Z",
+  "updatedBy": "agent"
+}
