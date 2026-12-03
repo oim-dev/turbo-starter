@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 3,
+  "dataVersion": 1,
+  "kind": "agent-run",
+  "id": "nMbfGfrE",
+  "revision": 1,
+  "key": null,
+  "aliases": [],
+  "data": {
+    "id": "nMbfGfrE",
+    "key": "RUN-nMbfGfrE",
+    "sessionId": "Kvu4Pkln",
+    "actor": "agent",
+    "operator": {
+      "name": "Sergei Gromov",
+      "email": "zz-gromov@ya.ru",
+      "source": "git"
+    },
+    "git": {
+      "branch": "master",
+      "commit": "2175fcddb63ba5e6bda312dab15d9e897a5a362a"
+    },
+    "client": "pi",
+    "sourceSessionId": "01a23c32-9a9c-746d-9e30-3b68d01acb21",
+    "startedAt": "2026-12-03T13:58:51.917Z",
+    "endedAt": null,
+    "startedSequence": 2,
+    "endedSequence": null,
+    "endReason": null,
+    "predecessorRunId": null,
+    "reason": [
+      ""
+    ],
+    "endSummary": null
+  },
+  "createdAt": "2026-12-03T13:58:51.917Z",
+  "createdBy": "agent",
+  "updatedAt": "2026-12-03T13:58:51.917Z",
+  "updatedBy": "agent"
+}

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 3,
+  "dataVersion": 1,
+  "kind": "work-session",
+  "id": "Kvu4Pkln",
+  "revision": 1,
+  "key": null,
+  "aliases": [],
+  "data": {
+    "id": "Kvu4Pkln",
+    "key": "S-Kvu4Pkln",
+    "title": "Запустить локальный dev-стек",
+    "description": [
+      "Поручение: «запусти проект в дев, там докер и остальные сервисы, сайт, админка, релей».",
+      "",
+      "Поднять штатный локальный dev-стек текущего репозитория: Docker-инфраструктуру, сайт, админку, API, фоновые процессы и Relay Web на настроенной базе. Оставить сервисы запущенными и вернуть проверенные адреса. Не менять продуктовый код, не останавливать чужие процессы и не сбрасывать существующие данные. Проверка: статусы контейнеров и процессов, локальные HTTP-ответы сайта, админки, API и Relay.",
+      ""
+    ],
+    "parentSessionId": null,
+    "originCheckpointId": null,
+    "createdByRunId": null,
+    "parentSequence": null,
+    "status": "open",
+    "currentRunId": "nMbfGfrE",
+    "sequence": 2,
+    "result": [
+      ""
+    ],
+    "createdAt": "2026-12-03T13:58:51.917Z",
+    "updatedAt": "2026-12-03T13:58:51.917Z",
+    "closedAt": null,
+    "revision": 1
+  },
+  "createdAt": "2026-12-03T13:58:51.917Z",
+  "createdBy": "agent",
+  "updatedAt": "2026-12-03T13:58:51.917Z",
+  "updatedBy": "agent"
+}
